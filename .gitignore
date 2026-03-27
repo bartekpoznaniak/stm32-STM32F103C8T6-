@@ -1,0 +1,14 @@
+# STM32CubeIDE
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.size
+*.trace
+*.d
+*.su
+*.swp
+.ioc
